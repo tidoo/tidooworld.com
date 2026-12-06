@@ -29,7 +29,9 @@ CNAME                custom domain
 
 Uses Web3Forms (`access_key` in `_src/pages/contact.html`). Submissions go to the inbox tied to that key.
 
-## DNS (Porkbun)
+## DNS (Cloudflare)
+
+Registrar is Porkbun, but nameservers point to Cloudflare, so records live in Cloudflare (same as arslanaziz.com). Set records to **DNS only** (grey cloud).
 
 | Type  | Host  | Answer |
 |-------|-------|--------|
@@ -39,4 +41,4 @@ Uses Web3Forms (`access_key` in `_src/pages/contact.html`). Submissions go to th
 | A     | (apex) | 185.199.111.153 |
 | CNAME | www   | tidoo.github.io |
 
-Delete Porkbun's default parking ALIAS/CNAME records first.
+Delete any existing A/AAAA/CNAME records for `@` and `www` first.
