@@ -1,0 +1,61 @@
+path: contact.html
+title: Contact Us | ANAFAA LLC
+description: Reach ANAFAA LLC to discuss a wholesale partnership. Contact us at info@anafaallc.com.
+---
+<section class="page-hero">
+  <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+  <div class="container">
+    <p class="eyebrow reveal">Contact</p>
+    <h1 class="reveal d1">Let's Discuss a <span class="hl">Wholesale Partnership</span></h1>
+    <p class="lead reveal d2">Send us a few details about your brand and product, and our team will follow up directly.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container contact-grid">
+    <aside class="info-card reveal">
+      <h3>General Inquiries</h3>
+      <div class="info-item"><span class="ic">{{icon:mail}}</span><div><small>Email</small><a href="mailto:info@anafaallc.com">info@anafaallc.com</a></div></div>
+      <div class="info-item"><span class="ic">{{icon:pin}}</span><div><small>Address</small>7901 4th St N, Suite #35820, St. Petersburg, FL 33702</div></div>
+      <div class="info-item"><span class="ic">{{icon:globe}}</span><div><small>Location</small>Florida, USA</div></div>
+      <p class="info-note">We typically respond within 1–2 business days, and every inquiry is reviewed personally by our team.</p>
+    </aside>
+
+    <div class="form-card reveal d1">
+      <form id="inquiry-form" novalidate>
+        <input type="hidden" name="access_key" value="098660f0-d003-47a7-9110-4c386a15ff09">
+        <input type="hidden" name="from_name" value="ANAFAA LLC Website (tidooworld.com)">
+        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="form-grid">
+          <div class="field"><label for="first_name">First Name <span class="req">*</span></label><input id="first_name" name="first_name" type="text" autocomplete="given-name" required></div>
+          <div class="field"><label for="last_name">Last Name <span class="req">*</span></label><input id="last_name" name="last_name" type="text" autocomplete="family-name" required></div>
+          <div class="field"><label for="company">Company / Brand <span class="req">*</span></label><input id="company" name="company" type="text" autocomplete="organization" required></div>
+          <div class="field"><label for="subject">Subject <span class="req">*</span></label><input id="subject" name="subject" type="text" placeholder="e.g. Wholesale Partnership Inquiry" required></div>
+          <div class="field"><label for="email">Business Email <span class="req">*</span></label><input id="email" name="email" type="email" autocomplete="email" required></div>
+          <div class="field"><label for="website">Website <span class="opt">(optional)</span></label><input id="website" name="website" type="text" placeholder="e.g. www.yourbrand.com" autocomplete="url"></div>
+          <div class="field full"><label for="product_category">Product Category <span class="opt">(optional)</span></label>
+            <select id="product_category" name="product_category">
+              <option value="">Select a category (optional)</option>
+              <option>Health &amp; Household</option>
+              <option>Pet Supplies</option>
+              <option>Beauty &amp; Personal Care</option>
+              <option>Home &amp; Kitchen</option>
+              <option>Kitchen &amp; Dining</option>
+              <option>Office Products</option>
+              <option>Baby Products</option>
+              <option>Sports &amp; Outdoors</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="field full"><label for="message">Message <span class="req">*</span></label><textarea id="message" name="message" placeholder="Tell us about your brand and what you're looking for in a wholesale partner." required></textarea></div>
+        </div>
+        <div class="form-foot">
+          <button type="submit" class="btn"><span>Send Inquiry</span> {{icon:arrow}}</button>
+          <p>Your message goes directly to our team, and we typically respond within 1–2 business days.</p>
+        </div>
+        <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+</section>
