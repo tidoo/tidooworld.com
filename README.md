@@ -4,7 +4,7 @@
 
 Static website for **www.tidooworld.com**, hosted on GitHub Pages (branch `main`, root). Domain registered at Porkbun.
 
-Content is currently copied from anafaallc.com (placeholder until Tidoo documents are ready).
+Content: TIDOO WORLD LLC (Florida, Doc No. L26000527106, effective 2026-10-14). Copy structure adapted from anafaallc.com.
 
 ## Structure
 

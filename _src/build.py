@@ -21,7 +21,7 @@ NAV = [
 ]
 
 ARROW = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>'
-MARK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20 12 4l8 16M7.5 13h9"/></svg>'
+MARK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h14M12 5v15"/></svg>'
 
 ICONS = {
     "arrow": ARROW,
@@ -86,11 +86,11 @@ def header(path):
             out.append(f'<a href="{href}"{cur}>{label}</a>')
         return "\n        ".join(out)
 
-    cta_href, cta_label = ("contact.html", "Contact Us") if path == "partner.html" else ("partner.html", "Partner With ANAFAA")
+    cta_href, cta_label = ("contact.html", "Contact Us") if path == "partner.html" else ("partner.html", "Partner With Tidoo World")
     return f"""<header class="site-header">
   <div class="container">
     <div class="bar">
-      <a href="index.html" class="logo" aria-label="ANAFAA home"><span class="logo-mark">{MARK}</span>ANAFAA</a>
+      <a href="index.html" class="logo" aria-label="Tidoo World home"><span class="logo-mark">{MARK}</span>TIDOO WORLD</a>
       <nav class="nav" aria-label="Primary">
         {links()}
       </nav>
@@ -110,8 +110,8 @@ FOOTER = f"""<footer class="site-footer">
   <div class="container">
     <div class="footer-top">
       <div class="about">
-        <a href="index.html" class="logo"><span class="logo-mark">{MARK}</span>ANAFAA</a>
-        <p>ANAFAA LLC is a Florida-registered wholesale distribution company partnering with brands and authorized distributors to source and distribute consumer products through Amazon.com.</p>
+        <a href="index.html" class="logo"><span class="logo-mark">{MARK}</span>TIDOO WORLD</a>
+        <p>Tidoo World LLC is a Florida-registered wholesale distribution company partnering with brands and authorized distributors to source and distribute consumer products through Amazon.com.</p>
       </div>
       <div>
         <h4>Company</h4>
@@ -138,9 +138,9 @@ FOOTER = f"""<footer class="site-footer">
         </ul>
       </div>
     </div>
-    <div class="wordmark" aria-hidden="true">ANAFAA</div>
+    <div class="wordmark" aria-hidden="true">TIDOO</div>
     <div class="footer-bottom">
-      <span>&copy; <span data-year>2026</span> Anafaa LLC. All rights reserved.</span>
+      <span>&copy; <span data-year>2026</span> Tidoo World LLC. All rights reserved.</span>
       <span>Florida, USA</span>
     </div>
   </div>

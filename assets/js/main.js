@@ -90,7 +90,7 @@
           }
         })
         .catch(function () {
-          status.innerHTML = 'Something went wrong. Please email us directly at <a href="mailto:info@anafaallc.com">info@anafaallc.com</a>.';
+          status.innerHTML = 'Something went wrong. Please email us directly at <a href="mailto:support@tidooworld.com">support@tidooworld.com</a>.';
           status.className = "form-status err";
         })
         .finally(function () {
