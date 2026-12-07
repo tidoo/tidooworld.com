@@ -42,3 +42,23 @@ Registrar is Porkbun, but nameservers point to Cloudflare, so records live in Cl
 | CNAME | www   | tidoo.github.io |
 
 Delete any existing A/AAAA/CNAME records for `@` and `www` first.
+
+## Email
+
+The site shows `info@tidooworld.com` as the contact address.
+
+**Receiving (Cloudflare Email Routing → Routing rules):**
+
+| Address | Forwards to |
+|---------|-------------|
+| `procurement@tidooworld.com` | `ultra.tidoo@gmail.com` |
+| `info@tidooworld.com` | `ultra.tidoo@gmail.com` |
+| Catch-all (any other address) | `ultra.tidoo@gmail.com` (active) |
+
+**Sending (Gmail `ultra.tidoo@gmail.com` → Settings → Accounts and Import → Send mail as):**
+
+- `procurement@tidooworld.com` (default) and `info@tidooworld.com`.
+- SMTP `smtp.gmail.com`, port 587, TLS, username `ultra.tidoo@gmail.com`, password is a Google App Password.
+- Chrome may have several Google accounts signed in. If "Add another email address" shows "Temporary Error (404)", use an Incognito window signed in only to ultra.tidoo.
+
+To add an address, create a routing rule in Cloudflare, then add it under Send mail as in Gmail and confirm the code Gmail sends.
